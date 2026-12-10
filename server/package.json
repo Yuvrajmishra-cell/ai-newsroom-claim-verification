@@ -1,0 +1,24 @@
+{
+  "name": "ai-newsroom-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend API and editorial guardrail layer for AI Newsroom",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.5.0",
+    "zod": "^4.6.7"
+  }
+}
